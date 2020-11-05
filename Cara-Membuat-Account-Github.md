@@ -18,7 +18,7 @@
 
 5. Pilihlah jenis pekerjaan kalian, disini saya memilih student, karena saya masih seorang pelajar
 
-![](https://1.bp.blogspot.com/-GhVsOdprol4/X6PFgvVHASI/AAAAAAAABDw/eENB5IYSMgAId8jQZYRZJQ18IdsmZduUwCLcBGAsYHQ/s320/Screenshot_7.png)
+![](https://1.bp.blogspot.com/-GhVsOdprol4/X6PFgvVHASI/AAAAAAAABDw/eENB5IYSMgAId8jQZYRZJQ18IdsmZduUwCLcBGAsYHQ/s1339/Screenshot_7.png)
 
 
 6. Setelah itu kalian disuruh memilih pilihan berapa banyak pengalaman memprogram yang kalian miliki, jika belum pernah pilih lah none.
