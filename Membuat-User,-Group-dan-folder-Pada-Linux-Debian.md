@@ -1,4 +1,4 @@
-1. Pertama kita buat dahulu user baru dengan menggunakan perintah **useradd **
+1. Pertama kita buat dahulu user baru dengan menggunakan perintah **useradd**
 
 
 ![](https://1.bp.blogspot.com/--nTfTdhTx_Q/X6Ow6UhdEsI/AAAAAAAABBs/gg3uHS5BvGwcP-0zJlauHQnn57xkQ8jwgCLcBGAsYHQ/s402/Screenshot_21.png)
