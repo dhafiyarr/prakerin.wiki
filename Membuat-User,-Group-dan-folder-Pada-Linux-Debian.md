@@ -18,12 +18,12 @@
 
 5. Langkah terakhir untuk melihat daftar group dan user nya gunakan perintah cat /etc/group
 
-  ************![](https://1.bp.blogspot.com/-ncxQ4JKHNHM/X6Ox9xLTERI/AAAAAAAABCI/XbdQCHXNfnQQtGcmS7WNthP1i82tzal5ACLcBGAsYHQ/s320/Screenshot_25.png)
+![](https://1.bp.blogspot.com/-ncxQ4JKHNHM/X6Ox9xLTERI/AAAAAAAABCI/XbdQCHXNfnQQtGcmS7WNthP1i82tzal5ACLcBGAsYHQ/s320/Screenshot_25.png)
 
 Seperti inilah hasil dari konfigurasii diatas
  
-  ![](https://1.bp.blogspot.com/-g6wsCdRcJ2Q/X6OyHxT9k7I/AAAAAAAABCQ/1wNPw8nxqtwwOARbLPEt8psP1d2vFxmxQCLcBGAsYHQ/s320/Screenshot_2.png)
+![](https://1.bp.blogspot.com/-g6wsCdRcJ2Q/X6OyHxT9k7I/AAAAAAAABCQ/1wNPw8nxqtwwOARbLPEt8psP1d2vFxmxQCLcBGAsYHQ/s320/Screenshot_2.png)
 
 Seperti ini hasil nya setelah saya membuat 10 user, 10 group dan 10 folder
- 
-  ![](https://1.bp.blogspot.com/-eeTwhYwfKnE/X6OyXDMjctI/AAAAAAAABCY/9GqnQXkPp2MfkHpwalPnY66e-HjYWcpowCLcBGAsYHQ/s320/Screenshot_26.png)
+
+![](https://1.bp.blogspot.com/-eeTwhYwfKnE/X6OyXDMjctI/AAAAAAAABCY/9GqnQXkPp2MfkHpwalPnY66e-HjYWcpowCLcBGAsYHQ/s320/Screenshot_26.png)
