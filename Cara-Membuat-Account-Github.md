@@ -1,7 +1,6 @@
 1. Pertama masuk lah pada link https://github.com/, lalu klik pada bagian sign up kemudian isilah username, email dan password untuk account github kalian, jika sudah klik Sign up for github.
 
-![](https://1.bp.blogspot.com/-2xkvyGhdJwI/X6PE7wnhKlI/AAAAAAAABDM/w2CLdpp66YIUwE3mAU2hhFSd2TXTAZYuACLcBGAsYHQ/s320/Screenshot_1.png)
-
+![](https://1.bp.blogspot.com/-2xkvyGhdJwI/X6PE7wnhKlI/AAAAAAAABDM/w2CLdpp66YIUwE3mAU2hhFSd2TXTAZYuACLcBGAsYHQ/s1346/Screenshot_1.png)
 
 2. Setelah itu klik verify.
 
