@@ -1,10 +1,35 @@
-1. CHMOD adalah perintah yang digunakan untuk merubah hak akses atau permission dari suatu file atau folder. Perintah chmod akan memungkinkan kita untuk mengganti permission dari file/folder. Setiap tipe permission memiliki nomer nya masing-masing, yaitu:
+1. CHMOD adalah perintah yang digunakan untuk merubah hak akses atau permission dari suatu file atau folder. 
 
-- R (Read) : 4
+Permission dalam linux bisa digambarkan notasi abjad R, W, X dan bisa digambarkan juga dengan angka:
+- 0 = no permission
 
-- W (Write): 2
+- 1 = --x = execute
 
-- X (Execute): 1
+- 2 = -w- = write
+
+- 3 = -wx = write & execute
+
+- 4 = r-- = read
+
+- 5 = r-x = read & execute
+
+- 6 = rw- = read & write
+
+- 7 = rwx = read, write, & execute
+
+Dasar notasi angka diatas adalah:
+
+- r (read) : 4
+
+- w (write): 2
+
+- x (execute): 1
+
+artinya semisal kalian ingin menggunakan hak akses r,w,x maka tinggal tambahkan aja 4+2+1 = 7
+
+sedangkan misalnya kalian ingin akses r,w maka tinggal tambahkan 4+2 = 6
+
+
 
 1. mengatur permission laporan_adm1.txt, laporan_adm2.txt, laporan_adm3.txt menjadi -rw-r-xr-x
 
