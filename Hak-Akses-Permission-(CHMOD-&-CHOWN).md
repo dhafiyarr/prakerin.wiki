@@ -1,4 +1,4 @@
-1. CHMOD adalah perintah yang digunakan untuk merubah hak akses atau permission dari suatu file atau folder. 
+1. CHMOD adalah perintah yang digunakan untuk merubah hak akses atau permission dari suatu file atau folder.
 
 Permission dalam linux bisa digambarkan notasi abjad R, W, X dan bisa digambarkan juga dengan angka:
 - 0 = no permission
@@ -204,7 +204,7 @@ kita lakukan pengecekan hak akses tersebut, dengan cara:
 ![](https://1.bp.blogspot.com/-SD0TMC7YHBw/X6z3-i59QoI/AAAAAAAABKs/t-2xYEQSivAhWGE2tWg3TWDE1S7ED-I-gCLcBGAsYHQ/s16000/Screenshot_52.png)
 
 
-- Masukkan perintah cat namafile untuk menampilkan kalimat yang telah kalian buat pada file sebelum nya
+- Masukkan perintah cat namafile untuk menampilkan kalimat yang telah kalian tulis pada file sebelum nya, dan lihat keluaran nya akan menampilkan kalimat yang kalian tulis pada file tadi.
 
 ![](https://1.bp.blogspot.com/-a5OP4gzWdB8/X6z3-iCg1jI/AAAAAAAABKw/EPkR5OoKAEcYAjkoE5GMlYj-KtuYQNAxACLcBGAsYHQ/s0/Screenshot_53.png)
 
