@@ -10,6 +10,7 @@ Folder: HRD
 User: 3
 
 
+
 1. Pertama kita buat dahulu user baru dengan menggunakan perintah useradd.
 
 ![](https://1.bp.blogspot.com/-jT2zSsKtGT8/X7O-aJZ7zuI/AAAAAAAABLo/UtMLGV14re4kZIkbgzQWsolroJfC7c2mACLcBGAsYHQ/s16000/Screenshot_1.png)
@@ -69,9 +70,13 @@ Seperti inilah keluaran nya.
 
 
 Divisi 2
+
 Group: Manajer Riset
+
 Folder: RND
+
 User: 5
+
 
 
 1. Buat user dengan menggunakan perintah useradd.
