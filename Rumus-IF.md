@@ -29,13 +29,13 @@ Contoh penggunaan rumus IF ganda:
 > **Rumus:**
 **=IF(Logical_Test;Value_if_True;IF(Logical_Test;Value_if_True;Value_if_False))**
 
-**Masukkanlah rumus pada K5, Jika sudah lakukan drag dari K5 hingga K15.**
+Masukkanlah rumus pada K5, Jika sudah lakukan drag dari K5 hingga K15.
 
 Berikut contoh perhitungan dan bentuk penulisan rumus nya, seperti pada tabel dibawah ini:
 
 ![](https://1.bp.blogspot.com/-bNZO5HCUUDw/YC4YjOVp6RI/AAAAAAAABb0/0KyIuUM9QhcjLzRKOH2b8oz3bfJoqWJKACLcBGAsYHQ/s1090/Screenshot_2.png)
 
 
-Seperti ini hasilnya
+Seperti ini hasilnya.
 
 ![](https://1.bp.blogspot.com/-bxbpVLTBlGg/YC4YixN6FEI/AAAAAAAABbs/CAzP0B7du149ZlERORWuGfok-eIY7FLVACLcBGAsYHQ/s1023/Screenshot_3.png)
