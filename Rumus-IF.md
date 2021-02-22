@@ -26,7 +26,7 @@ Berikut contoh perhitungan dan bentuk penulisan rumus nya, seperti pada tabel di
 ![](https://1.bp.blogspot.com/-ZnrZoaolnTM/YDN6ujAPm_I/AAAAAAAABcQ/_BjkkO2EfP8cg57WrcRoXM5v8N0LAjHLgCLcBGAsYHQ/s1335/Screenshot_2.png)
 
 
-Berikut hasilnya
+Berikut hasilnya.
 
 ![](https://1.bp.blogspot.com/-GT4qk77b4MY/YDN9MiqCuLI/AAAAAAAABcc/tEpRJVqYSLoRgP0Mmr5AUWOJhmyjpjzSQCLcBGAsYHQ/s1339/Screenshot_3.png)
 
@@ -59,7 +59,7 @@ Berikut contoh perhitungan dan bentuk penulisan rumus nya, seperti pada tabel di
 ![](https://1.bp.blogspot.com/-NDxT7_TpTtc/YDN-ub9XJGI/AAAAAAAABcw/eyKiW81ftvUDxQcvWUdZjZF2JVOKMilVQCLcBGAsYHQ/s1326/Screenshot_5.png)
 
 
-Berikut hasilnya
+Berikut hasilnya.
 
 ![](https://1.bp.blogspot.com/-iX4QuaWMeYQ/YDN_YZdPiUI/AAAAAAAABc8/VhdSyWNEwfkXq0KQXnfiXOuRbCFUI_UCwCLcBGAsYHQ/s1328/Screenshot_7.png)
 
